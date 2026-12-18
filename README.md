@@ -23,12 +23,7 @@ question → top passages from FAISS → Llama 3.1 8B on Groq → answer in a Fl
 
 ## Run it
 
-Create a `.env` file with:
-
-```bash
-GROQ_API_KEY=...
-HF_TOKEN=...
-```
+Copy `.env.example` to `.env` and set `GROQ_API_KEY` and `HF_TOKEN`.
 
 ```bash
 pip install -r requirements.txt
