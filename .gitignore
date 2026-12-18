@@ -1,3 +1,13 @@
 .env
-RAG_Medcal_Chatbot.egg-info\
-S:\rag_med\logs\
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Runtime output
+logs/
+vectorstore/
+data/*.pdf

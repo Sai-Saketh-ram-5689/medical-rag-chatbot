@@ -1,7 +1,8 @@
-langchain
-langchain_community
-langchain_huggingface
-langchain_groq
+# langchain is pinned below 1.0: the code uses langchain.chains and langchain.text_splitter
+langchain>=0.3,<1
+langchain_community>=0.3,<0.4
+langchain_huggingface<1
+langchain_groq<1
 faiss-cpu
 pypdf
 huggingface_hub
